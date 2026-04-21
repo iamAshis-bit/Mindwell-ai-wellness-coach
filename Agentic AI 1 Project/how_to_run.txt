@@ -1,0 +1,7 @@
+------------
+# RUN CODE  |
+------------
+
+pip install -r requirements.txt
+export OPENAI_API_KEY="sk-..."  #Enter Your API key
+streamlit run capstone_streamlit.py
